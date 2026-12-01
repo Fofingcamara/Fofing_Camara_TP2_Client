@@ -4,7 +4,7 @@
 extern "C"{
 #endif
 
-int raylib_start(void);
+int lancer_client(const char* host, const char* port);
 
 #ifdef __cplusplus
 }

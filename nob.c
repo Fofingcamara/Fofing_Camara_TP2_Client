@@ -34,5 +34,6 @@ int main(int argc, char** argv){
   nob_cc_output(&cmd, "./Deployment/game.exe");
   cmd_append(&cmd,"-lstdc++");
   cmd_append(&cmd,RAYLIB_LFLAGS);
+  nob_cmd_append(&cmd, "-lws2_32");
   if(!cmd_run_sync_and_reset(&cmd)) return 1;
 }

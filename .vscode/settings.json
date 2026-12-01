@@ -23,5 +23,6 @@
     ],
     "terminal.integrated.env.windows": {
         "PATH": "${workspaceFolder}/Tools/w64devkit/bin;${env:PATH}"
-    }
+    },
+    "cmake.sourceDirectory": "D:/Cours_De_Reseaux/TicTacToeClient/Libraries/raylib"
 }

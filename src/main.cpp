@@ -7,5 +7,5 @@ int WINAPI WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR lpCmdLine
 #else
 int main(int argc, char** argv){
 #endif
-    return raylib_start();
+    return lancer_client("168.138.65.240", "6969");
 }
